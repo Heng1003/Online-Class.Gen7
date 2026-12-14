@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-900 text-white">
+
+  <!-- NAVBAR -->
+  <nav class="flex justify-between items-center px-8 py-5 bg-gray-800 sticky top-0 z-50">
+    <h1 class="text-2xl font-bold text-cyan-400">Portfolio</h1>
+
+    <ul class="hidden md:flex gap-8">
+      <li><a href="#home" class="hover:text-cyan-400">Home</a></li>
+      <li><a href="#projects" class="hover:text-cyan-400">Projects</a></li>
+      <li><a href="#skills" class="hover:text-cyan-400">Skills</a></li>
+      <li><a href="#contact" class="hover:text-cyan-400">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center px-5">
+
+    <img src="image/heng.jpg" alt=""
+      class="w-40 h-40 rounded-full border-4 border-cyan-400 mb-6"
+      data-aos="zoom-in">
+
+    <h2 class="text-5xl font-bold mb-4" data-aos="fade-up">
+      Hi, I'm Sokheng
+    </h2>
+
+    <p class="text-gray-300 max-w-xl mb-6" data-aos="fade-up" data-aos-delay="200">
+      Frontend Developer passionate about creating responsive and beautiful websites using HTML, CSS, and Tailwind.
+    </p>
+
+    <button class="bg-cyan-500 px-6 py-3 rounded-full hover:bg-cyan-600 transition"
+      data-aos="fade-up"
+      data-aos-delay="400">
+      Explore My Work
+    </button>
+  </section>
+
+  <!-- PROJECT SECTION -->
+  <section id="projects" class="py-20 px-8">
+
+    <h2 class="text-4xl font-bold text-center mb-14" data-aos="fade-up">
+      My Projects
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Pic 1 -->
+      <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-lg"
+        data-aos="fade-up">
+
+        <img src="https://img.freepik.com/free-photo/two-young-beautiful-smiling-hipster-female-trendy-white-sweater-coat_158538-16931.jpg?semt=ais_hybrid&w=740&q=80" class="w-full" alt="">
+
+        <div class="p-5">
+          <h3 class="text-2xl font-bold mb-3">Fashion Website</h3>
+
+          <p class="text-gray-400">
+            Enjoys with our new collection.
+          </p>
+        </div>
+      </div>
+
+      <!-- Pic 2 -->
+      <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-lg"
+        data-aos="fade-up"
+        data-aos-delay="200">
+
+        <img src="https://esquirescoffee.co.uk/wp-content/uploads/2023/10/coffeebackgroundunsplash.jpg" class="w-full" alt="">
+
+        <div class="p-5">
+          <h3 class="text-2xl font-bold mb-3">Coffee Shop</h3>
+
+          <p class="text-gray-400">
+            Let grab any coffee here.
+          </p>
+        </div>
+      </div>
+
+      <!-- Pic 3 -->
+      <div class="bg-gray-800 rounded-2xl overflow-hidden shadow-lg"
+        data-aos="fade-up"
+        data-aos-delay="400">
+
+        <img src="https://media.istockphoto.com/id/1574504304/photo/three-happy-puppy-dogs-inside-of-a-shopping-trolley-in-a-pet-store.jpg?s=612x612&w=0&k=20&c=4sB5PzYXGJPCWbGAOF1I8EohD401EF5VQino8h8kwck=" class="w-full" alt="">
+
+        <div class="p-5">
+          <h3 class="text-2xl font-bold mb-3">Pet Store</h3>
+
+          <p class="text-gray-400">
+            Feel free to find your new member.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="py-20 bg-gray-800">
+
+    <h2 class="text-4xl font-bold text-center mb-14" data-aos="fade-up">
+      Technologies & Skills
+    </h2>
+
+    <div class="flex flex-wrap justify-center gap-6 px-6">
+
+      <div class="skill" data-aos="zoom-in">HTML</div>
+      <div class="skill" data-aos="zoom-in">CSS</div>
+      <div class="skill" data-aos="zoom-in">Tailwind</div>
+      <div class="skill" data-aos="zoom-in">JavaScript</div>
+      <div class="skill" data-aos="zoom-in">Responsive Design</div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="py-20 px-8">
+
+    <h2 class="text-4xl font-bold text-center mb-14" data-aos="fade-up">
+      Contact Me Here
+    </h2>
+
+    <form class="max-w-2xl mx-auto flex flex-col gap-6"
+      data-aos="fade-up">
+
+      <input type="text"
+        placeholder="Your Name"
+        class="p-4 rounded-lg bg-gray-800 outline-none">
+
+      <input type="email"
+        placeholder="Your Email"
+        class="p-4 rounded-lg bg-gray-800 outline-none">
+
+      <textarea
+        rows="5"
+        placeholder="Your Message"
+        class="p-4 rounded-lg bg-gray-800 outline-none"></textarea>
+
+      <button class="bg-cyan-500 py-3 rounded-lg hover:bg-cyan-600 transition">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-800 py-6 text-center text-gray-400">
+    © 2026 Sokheng Portfolio | All Rights Reserved
+  </footer>
+
+  <!-- AOS SCRIPT -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
